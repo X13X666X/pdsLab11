@@ -1,0 +1,5 @@
+﻿  UnitTest4.cpp
+C:\Users\Lorn\source\repos\psd11\FileName.cpp(51,56): warning C4566: символ, представленный универсальным именем символа "\u221E", невозможно представить в текущей кодовой странице (1251)
+  (компиляция исходного файла "/UnitTest4.cpp")
+  
+  UnitTest4.vcxproj -> C:\Users\Lorn\source\repos\psd11\x64\Debug\UnitTest4.dll
